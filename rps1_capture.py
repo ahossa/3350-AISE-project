@@ -1,5 +1,6 @@
 """Input sampling and temporal agreement for a four-hand RPS-1 round."""
 
+from dataclasses import dataclass
 import math
 from pathlib import Path
 import time
@@ -7,6 +8,21 @@ import time
 import cv2
 import numpy as np
 from scipy.optimize import linear_sum_assignment
+
+
+WEBCAM_COUNTDOWN_SECONDS = 3
+WEBCAM_BURST_SECONDS = .9
+WEBCAM_BURST_SAMPLES = 9
+
+
+@dataclass
+class BurstResult:
+    perception: object = None
+    recommendation: object = None
+    sample_count: int = 0
+    agreeing_count: int = 0
+    processing_ms: float = 0.0
+    reason: str = ""
 
 
 def spatial_matches(detection_centres, known_centres, image_size, max_distance):
@@ -52,16 +68,23 @@ def read_video_frames(path, start_seconds=0.0, duration=1.0, sample_count=9):
         capture.release()
 
 
-def webcam_burst(camera_index=0, countdown=3, duration=0.9, sample_count=9):
+def open_webcam(camera_index):
+    capture = cv2.VideoCapture(camera_index)
+    if not capture.isOpened():
+        capture.release()
+        raise OSError(f"Could not open camera {camera_index}. Check camera access and the index.")
+    capture.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
+    capture.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
+    return capture
+
+
+def webcam_burst(camera_index=0, countdown=WEBCAM_COUNTDOWN_SECONDS,
+                 duration=WEBCAM_BURST_SECONDS, sample_count=WEBCAM_BURST_SAMPLES):
     """Capture a short burst while both players hold their opening gestures."""
     if countdown < 0 or duration <= 0 or sample_count < 1:
         raise ValueError("Invalid webcam sampling settings.")
-    capture = cv2.VideoCapture(camera_index)
+    capture = open_webcam(camera_index)
     try:
-        if not capture.isOpened():
-            raise OSError(f"Could not open camera {camera_index}. Check camera access and the index.")
-        capture.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
-        capture.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
         for _ in range(12):
             if not capture.grab():
                 return []
