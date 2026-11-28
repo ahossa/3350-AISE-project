@@ -41,7 +41,7 @@ results/         every table (CSV) and figure (PNG) the notebook produces
 |---|---|---|
 | `CAPTURE_CONFIG` | §2.0 | which image edge is ours, mirrored image, assignment rule (`orientation` / `position` / `hybrid`) |
 | `DEMO_INDEX` | §3.2 | which of the 5 sample images to load (0–4) |
-| `PLAY_SOURCE`, `PRIVATE` | §3.3 | `manual` / `file` / `webcam`; hide the sampled choice until `reveal(system)` |
+| `PLAY_SOURCE`, `PRIVATE` | §3.3 | `manual` / `file` / `webcam`; hide the sampled choice until you set `REVEAL_NOW = True` in the reveal cell |
 | `RUN_LABELING_*` | §2.5 | start the labelling tool |
 | `USE_EXTERNAL_DATASET`, `RETRAIN` | §2.6 | training options |
 | `SEED` | §2.0 | seed for every test/simulation (live play is unseeded on purpose) |
