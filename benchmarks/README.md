@@ -53,3 +53,36 @@ python rps1_public_benchmark.py train \
   --fingerprints /tmp/training-fingerprints.txt.gz \
   --summary /tmp/rps-public-training.json
 ```
+
+## Detector recovery on the fixed Roboflow split
+
+The original full-frame pass left **30 of 160 annotated hands unmatched**, across 25 images. They included 14 rocks, 10 scissors, and six papers. Sixteen already had an unused landmark detection with at least 60% of its points inside the annotation. Nine annotation boxes came within 2.5% of the frame border. These tallies describe overlapping cases.
+
+The overlays showed several distinct cases. Both landmarks on `val_053.jpg` were inside boxes that included much more image area than the hand keypoints. `val_066.jpg` contains an edge-cut scissors gesture with no baseline landmarks. `val_042.jpg` contains an unmatched annotation only 5 × 9 pixels wide and tall. [Per-annotation audit](detector-misses.csv)
+
+The comparison reuses the same 100 photos, labels, trained classifier, and 0.25 box-IoU criterion. The **strict matches** column uses that original rule. **With containment** additionally matches unused detections with at least 60% of their landmarks inside an unused annotation. This second count diagnoses box disagreement. An unmatched prediction may be a second view of a hand, an erroneous landmark cluster, or a real hand outside the labeled gestures. Timing is median detector inference per image on the benchmark machine, and varies with the number of recovery passes.
+
+| Configuration | Strict matches | With containment | Correct gestures | Unmatched predictions | Median ms |
+|---|---:|---:|---:|---:|---:|
+| Full frame only | 130/160 | 146/160 | 125 | 20 | 21 |
+| + full-frame 180° | 132/160 | 149/160 | 127 | 21 | 43 |
+| + full-frame quarter turns | 134/160 | 151/160 | 128 | 21 | 88 |
+| Previous notebook detector | 135/160 | 154/160 | 129 | 41 | 129 |
+| Adaptive crops only, no rotations | 138/160 | 157/160 | 131 | 38 | 172 |
+| 180° + oriented crops | 138/160 | 157/160 | 131 | 43 | 195 |
+| 180° + confirmed oriented crops | 136/160 | 153/160 | 131 | 31 | 204 |
+
+The notebook uses **confirmed oriented crops** with the 180° fallback. It recovered six original strict misses and lost no original strict matches. Compared with the previous notebook detector, it produced ten fewer unmatched predictions and two more correct gesture labels. The unconfirmed crop-only setting gave two more strict matches than the new default and the same number of correct gesture labels, with seven more unmatched predictions. Keeping the confirmation step reduces the chance that extra candidates cause the four-hand quality check to reject a round.
+
+The public split guided this recovery work. The team's overhead photos and video clips will measure how it behaves in the intended setup. [Machine-readable results](detector-recovery.json)
+
+Run the detector comparison from the repository root:
+
+```sh
+python rps1_detection_benchmark.py \
+  --roboflow /path/to/roboflow-mirror \
+  --dataset-revision 425d28ee29ed2f13b0427b12bd70f49debb7fc45 \
+  --gesture-model models/gesture_recognizer.task \
+  --baseline-summary benchmarks/roboflow-val.json \
+  --output /tmp/detector-recovery.json --misses /tmp/detector-misses.csv
+```

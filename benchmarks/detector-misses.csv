@@ -1,0 +1,31 @@
+image,annotation_index,label,near_frame_edge,best_full_frame_iou,full_frame_has_landmark_centre,full_frame_containment_match,full_frame,rotation_180,rotation_quarter_turns,previous_detector,crop_recovery,rotation_and_crops,confirmed_recovery
+val_042.jpg,0,P,False,0.0,False,False,,,,,,,
+val_048.jpg,1,R,False,0.227,True,True,,,,,,,
+val_049.jpg,1,R,True,0.0,False,False,,,,row crop,row crop,row crop,row crop
+val_050.jpg,0,S,False,0.0,False,False,,rotate 180,rotate 180,rotate 180,padded frame,rotate 180,rotate 180
+val_053.jpg,0,S,False,0.244,True,True,,,,,,,
+val_053.jpg,1,R,False,0.141,True,True,,,,,,,
+val_054.jpg,1,R,False,0.117,True,True,,,,,,,
+val_056.jpg,2,R,False,0.236,True,True,,,,,,,
+val_057.jpg,1,P,False,0.148,True,True,,,,,,,
+val_058.jpg,1,P,False,0.0,False,False,,,rotate 90,,,,left crop
+val_059.jpg,0,S,False,0.208,True,True,,,,,,,
+val_059.jpg,1,R,False,0.16,True,True,,,,,,,
+val_060.jpg,1,R,False,0.189,True,True,,,,,,,
+val_061.jpg,0,S,True,0.0,False,False,,,,,,,
+val_062.jpg,0,S,True,0.0,False,False,,,,,,,
+val_063.jpg,0,R,True,0.0,False,False,,,,,,,
+val_064.jpg,0,R,True,0.0,False,False,,,,,padded frame,padded frame,
+val_064.jpg,1,S,False,0.165,True,True,,,,,,,
+val_066.jpg,0,S,True,0.0,False,False,,,,,,,
+val_074.jpg,2,P,False,0.002,False,False,,,,row crop,row crop,row crop,
+val_075.jpg,2,P,False,0.0,False,False,,,rotate 90,,right crop,right crop,
+val_077.jpg,0,S,False,0.171,True,True,,,,,,,
+val_077.jpg,3,P,False,0.168,True,True,,,,,,,
+val_079.jpg,0,R,True,0.15,True,True,,,,,,,
+val_079.jpg,1,R,True,0.168,True,True,,,,,,,
+val_080.jpg,0,R,False,0.211,True,True,,,,,,,
+val_092.jpg,0,R,True,0.0,False,False,,rotate 180,rotate 180,rotate 180,row crop,rotate 180,rotate 180
+val_094.jpg,0,R,False,0.142,True,True,,,,,,,
+val_099.jpg,1,S,False,0.008,False,False,,,,quadrant crop,quadrant crop,quadrant crop,quadrant crop
+val_100.jpg,1,S,False,0.01,False,False,,,,,padded frame,padded frame,padded frame

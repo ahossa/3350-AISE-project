@@ -1,6 +1,6 @@
 # AISE 3350A RPS-1 group project
 
-Open **AISE3350_RPS1_Project.ipynb** from the project folder after installing `requirements.txt`. The notebook uses the capture, features, and strategy modules alongside it. The bundled MediaPipe Hand Landmarker works offline. Setup also tries to download Google's pinned Gesture Recognizer, verifies its checksum, and uses it when available. Set `DOWNLOAD_GESTURE_MODEL = False` for offline setup. If the download fails, place the file from `GESTURE_MODEL_URL` in `models/gesture_recognizer.task`.
+Open **AISE3350_RPS1_Project.ipynb** from the project folder after installing `requirements.txt`. The notebook uses the capture, detector, features, and strategy modules alongside it. The bundled MediaPipe Hand Landmarker works offline. Setup also tries to download Google's pinned Gesture Recognizer, verifies its checksum, and uses it when available. Set `DOWNLOAD_GESTURE_MODEL = False` for offline setup. If the download fails, place the file from `GESTURE_MODEL_URL` in `models/gesture_recognizer.task`.
 
 ## Play a round
 
@@ -9,11 +9,13 @@ Open **AISE3350_RPS1_Project.ipynb** from the project folder after installing `r
 3. **Reveal after commitment.** Keep `PRIVATE = True` for a match. After both players commit, run the reveal cell with `REVEAL_NOW = True`, then reset the flag. The notebook displays the sampled physical hand to keep.
 4. **Optional repeated-play adaptation.** Set `STRATEGY_MODE = 'bounded'`. After the reveal, set `OPPONENT_KEPT_SIDE` to `LEFT` or `RIGHT` from the camera's view and run the result cell. The model stays in memory for the match. Run `match_opponent = OpponentModel(budget=0.05)` to reset it for another opponent. Nash is the default and the fallback until enough pre-outcome forecasts improve on the equilibrium forecast. The 0.05 payoff bound assumes correct gesture labels.
 
-The video paths require recent agreement on the four gesture labels and their positions. A rejected round prompts a retake or manual entry. Video is sampled locally. The notebook can save annotated previews during public play.
+The video paths require recent agreement on the four gesture labels and their positions. When the full frame misses a hand, a rotated pass and overlapping crops can recover it. A new crop-only hand needs a confirming pass. A rejected round prompts a retake or manual entry. Video is sampled locally. The notebook can save annotated previews during public play.
 
 ## Public-data classifier
 
 The feature branch includes a landmark classifier trained on DrGFreeman and HaGRID. Set `SHAPE_CLASSIFIER = 'ml'` in §2.0 to run it. The default still uses pretrained MediaPipe when available. See the [public comparison and reproduction commands](benchmarks/README.md) for the exact benchmark data and compatible scikit-learn version.
+
+See the [detector recovery audit](benchmarks/README.md#detector-recovery-on-the-fixed-roboflow-split) for the fixed-set rotation and crop comparisons.
 
 ## Collect and evaluate
 
@@ -23,7 +25,7 @@ The feature branch includes a landmark classifier trained on DrGFreeman and HaGR
 - §3.6 reports detection, player assignment, classification, decision agreement, accepted coverage, and payoff floor loss. Use `data/validation/` for separate development sessions and set `RUN_PIPELINE_COMPARISON = True` to compare classifiers, player assignment rules, and recovery paths. Video results include agreement for the burst and for the final sampled frame. Choose settings on development sessions before reporting the final holdout.
 - Optional external training images go in `data/external/{rock,paper,scissors}/` or `data/external/hagrid/{fist,palm,peace,peace_inverted}/`. The HaGRID adapter ignores its `rock` class. Set `USE_EXTERNAL_DATASET = True` in §2.6 to use them.
 
-Use the notebook's synthetic strategy and geometry results to verify the logic. Report actual capture performance using the team's data. Submit the notebook, its three imported Python modules, the demo photos and labels, the supporting model files or download instructions, and the completed report. Run `python -m unittest discover -s tests` for the focused regression checks, then restart the kernel and run the notebook top to bottom.
+Use the notebook's synthetic strategy and geometry results to verify the logic. Report actual capture performance using the team's data. Submit the notebook, its four imported Python modules, the demo photos and labels, the supporting model files or download instructions, and the completed report. Run `python -m unittest discover -s tests` for the focused regression checks, then restart the kernel and run the notebook top to bottom.
 
 - [Google Gesture Recognizer documentation](https://developers.google.com/edge/mediapipe/solutions/vision/gesture_recognizer)
 - [Safe opponent exploitation paper](https://www.cs.cmu.edu/~sandholm/safeExploitation.teac15.pdf)

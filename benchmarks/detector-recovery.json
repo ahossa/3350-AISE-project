@@ -1,0 +1,201 @@
+{
+  "dataset_revision": "425d28ee29ed2f13b0427b12bd70f49debb7fc45",
+  "split": "val",
+  "dataset_manifest_sha256": "14da74defcc48df081ec47b39a15b02e529a3d3537644e5d1837f6f236b41acd",
+  "gesture_model_sha256": "97952348cf6a6a4915c2ea1496b4b37ebabc50cbbf80571435643c455f2b0482",
+  "classifier_sha256": "dfbeeaf6b9a19b54f2d26c759f26abb1d8dd2e0562f2adcc33963dddf61e218c",
+  "images": 100,
+  "annotations": 160,
+  "strict_iou": 0.25,
+  "diagnostic_containment": 0.6,
+  "configs": {
+    "full_frame": {
+      "detections": 150,
+      "matches": 130,
+      "unmatched_detections": 20,
+      "additional_containment_matches": 16,
+      "photos_with_all_hands_matched": 75,
+      "correct_gestures": 125,
+      "recall_iou_025": 0.8125,
+      "matched_fraction_of_detections": 0.8666666666666667,
+      "recall_including_containment": 0.9125,
+      "correct_gestures_over_all_annotations": 0.78125,
+      "p50_inference_ms": 20.76858349937538,
+      "p95_inference_ms": 38.32304645093245,
+      "matched_by_class": {
+        "P": 50,
+        "R": 44,
+        "S": 36
+      },
+      "matched_by_pass": {
+        "full": 130
+      },
+      "baseline_misses_recovered": 0,
+      "baseline_matches_lost": 0
+    },
+    "rotation_180": {
+      "detections": 153,
+      "matches": 132,
+      "unmatched_detections": 21,
+      "additional_containment_matches": 17,
+      "photos_with_all_hands_matched": 77,
+      "correct_gestures": 127,
+      "recall_iou_025": 0.825,
+      "matched_fraction_of_detections": 0.8627450980392157,
+      "recall_including_containment": 0.93125,
+      "correct_gestures_over_all_annotations": 0.79375,
+      "p50_inference_ms": 42.877250498349895,
+      "p95_inference_ms": 76.24553474779532,
+      "matched_by_class": {
+        "P": 50,
+        "R": 45,
+        "S": 37
+      },
+      "matched_by_pass": {
+        "full": 130,
+        "rotate 180": 2
+      },
+      "baseline_misses_recovered": 2,
+      "baseline_matches_lost": 0
+    },
+    "rotation_quarter_turns": {
+      "detections": 155,
+      "matches": 134,
+      "unmatched_detections": 21,
+      "additional_containment_matches": 17,
+      "photos_with_all_hands_matched": 79,
+      "correct_gestures": 128,
+      "recall_iou_025": 0.8375,
+      "matched_fraction_of_detections": 0.864516129032258,
+      "recall_including_containment": 0.94375,
+      "correct_gestures_over_all_annotations": 0.8,
+      "p50_inference_ms": 88.02297900001577,
+      "p95_inference_ms": 152.17359169764677,
+      "matched_by_class": {
+        "P": 52,
+        "R": 45,
+        "S": 37
+      },
+      "matched_by_pass": {
+        "full": 130,
+        "rotate 180": 2,
+        "rotate 90": 2
+      },
+      "baseline_misses_recovered": 4,
+      "baseline_matches_lost": 0
+    },
+    "previous_detector": {
+      "detections": 176,
+      "matches": 135,
+      "unmatched_detections": 41,
+      "additional_containment_matches": 19,
+      "photos_with_all_hands_matched": 80,
+      "correct_gestures": 129,
+      "recall_iou_025": 0.84375,
+      "matched_fraction_of_detections": 0.7670454545454546,
+      "recall_including_containment": 0.9625,
+      "correct_gestures_over_all_annotations": 0.80625,
+      "p50_inference_ms": 129.06335399929958,
+      "p95_inference_ms": 151.52694934840838,
+      "matched_by_class": {
+        "P": 51,
+        "R": 46,
+        "S": 38
+      },
+      "matched_by_pass": {
+        "full": 129,
+        "row crop": 3,
+        "rotate 180": 2,
+        "quadrant crop": 1
+      },
+      "baseline_misses_recovered": 5,
+      "baseline_matches_lost": 0
+    },
+    "crop_recovery": {
+      "detections": 176,
+      "matches": 138,
+      "unmatched_detections": 38,
+      "additional_containment_matches": 19,
+      "photos_with_all_hands_matched": 82,
+      "correct_gestures": 131,
+      "recall_iou_025": 0.8625,
+      "matched_fraction_of_detections": 0.7840909090909091,
+      "recall_including_containment": 0.98125,
+      "correct_gestures_over_all_annotations": 0.81875,
+      "p50_inference_ms": 172.07102100110205,
+      "p95_inference_ms": 198.8599857495501,
+      "matched_by_class": {
+        "P": 52,
+        "R": 47,
+        "S": 39
+      },
+      "matched_by_pass": {
+        "full": 130,
+        "row crop": 3,
+        "padded frame": 3,
+        "right crop": 1,
+        "quadrant crop": 1
+      },
+      "baseline_misses_recovered": 8,
+      "baseline_matches_lost": 0
+    },
+    "rotation_and_crops": {
+      "detections": 181,
+      "matches": 138,
+      "unmatched_detections": 43,
+      "additional_containment_matches": 19,
+      "photos_with_all_hands_matched": 82,
+      "correct_gestures": 131,
+      "recall_iou_025": 0.8625,
+      "matched_fraction_of_detections": 0.7624309392265194,
+      "recall_including_containment": 0.98125,
+      "correct_gestures_over_all_annotations": 0.81875,
+      "p50_inference_ms": 195.19508350094839,
+      "p95_inference_ms": 230.7660868495077,
+      "matched_by_class": {
+        "P": 52,
+        "R": 47,
+        "S": 39
+      },
+      "matched_by_pass": {
+        "full": 130,
+        "row crop": 2,
+        "rotate 180": 2,
+        "padded frame": 2,
+        "right crop": 1,
+        "quadrant crop": 1
+      },
+      "baseline_misses_recovered": 8,
+      "baseline_matches_lost": 0
+    },
+    "confirmed_recovery": {
+      "detections": 167,
+      "matches": 136,
+      "unmatched_detections": 31,
+      "additional_containment_matches": 17,
+      "photos_with_all_hands_matched": 81,
+      "correct_gestures": 131,
+      "recall_iou_025": 0.85,
+      "matched_fraction_of_detections": 0.8143712574850299,
+      "recall_including_containment": 0.95625,
+      "correct_gestures_over_all_annotations": 0.81875,
+      "p50_inference_ms": 203.88783399903332,
+      "p95_inference_ms": 249.90445414823625,
+      "matched_by_class": {
+        "P": 51,
+        "R": 46,
+        "S": 39
+      },
+      "matched_by_pass": {
+        "full": 130,
+        "row crop": 1,
+        "rotate 180": 2,
+        "left crop": 1,
+        "quadrant crop": 1,
+        "padded frame": 1
+      },
+      "baseline_misses_recovered": 6,
+      "baseline_matches_lost": 0
+    }
+  }
+}
