@@ -8,6 +8,7 @@ AISE3350_RPS1_Project.ipynb   notebook: code + report skeleton
 requirements.txt
 models/          hand_landmarker.task (auto-downloaded) + trained classifier (created by §2.6)
 data/train/      photos for training/tuning  + labels.json (created by the labelling tool)
+data/originals/  untouched copies of photos that were rotated afterwards (not used by the code)
 data/test/       held-out photos for evaluation + labels.json
 data/external/   optional Kaggle Rock-Paper-Scissors images
 sample_images/   the 5 demonstration photos + expected_labels.json
