@@ -1,0 +1,175 @@
+{
+  "split": "val",
+  "dataset_revision": "425d28ee29ed2f13b0427b12bd70f49debb7fc45",
+  "dataset_manifest_sha256": "14da74defcc48df081ec47b39a15b02e529a3d3537644e5d1837f6f236b41acd",
+  "model_sha256": "dfbeeaf6b9a19b54f2d26c759f26abb1d8dd2e0562f2adcc33963dddf61e218c",
+  "gesture_model_sha256": "97952348cf6a6a4915c2ea1496b4b37ebabc50cbbf80571435643c455f2b0482",
+  "counts": {
+    "input_images": 100,
+    "detections": 150,
+    "images_with_gesture_annotations": 100,
+    "unmatched_detections": 20,
+    "evaluated_images": 100,
+    "gesture_annotations": 160,
+    "matched_annotations": 130
+  },
+  "iou_minimum": 0.25,
+  "trained": {
+    "correct": 125,
+    "matched_accuracy": 0.9615384615384616,
+    "matched_macro_f1": 0.9604367485752867,
+    "correct_over_all_annotations": 0.78125,
+    "withheld_prediction_on_matched": 0,
+    "image_all_annotations_correct": 71,
+    "class_counts": {
+      "R": {
+        "matched": 44,
+        "correct": 43,
+        "annotations": 58
+      },
+      "P": {
+        "matched": 50,
+        "correct": 47,
+        "annotations": 56
+      },
+      "S": {
+        "matched": 36,
+        "correct": 35,
+        "annotations": 46
+      }
+    },
+    "matched_confusion": {
+      "R": {
+        "R": 43,
+        "P": 0,
+        "S": 1,
+        "?": 0
+      },
+      "P": {
+        "R": 1,
+        "P": 47,
+        "S": 2,
+        "?": 0
+      },
+      "S": {
+        "R": 1,
+        "P": 0,
+        "S": 35,
+        "?": 0
+      }
+    }
+  },
+  "pretrained": {
+    "correct": 13,
+    "matched_accuracy": 0.1,
+    "matched_macro_f1": 0.1817148916830783,
+    "correct_over_all_annotations": 0.08125,
+    "withheld_prediction_on_matched": 117,
+    "image_all_annotations_correct": 9,
+    "class_counts": {
+      "R": {
+        "matched": 44,
+        "correct": 2,
+        "annotations": 58
+      },
+      "P": {
+        "matched": 50,
+        "correct": 6,
+        "annotations": 56
+      },
+      "S": {
+        "matched": 36,
+        "correct": 5,
+        "annotations": 46
+      }
+    },
+    "matched_confusion": {
+      "R": {
+        "R": 2,
+        "P": 0,
+        "S": 0,
+        "?": 42
+      },
+      "P": {
+        "R": 0,
+        "P": 6,
+        "S": 0,
+        "?": 44
+      },
+      "S": {
+        "R": 0,
+        "P": 0,
+        "S": 5,
+        "?": 31
+      }
+    }
+  },
+  "pretrained_game_only": {
+    "correct": 92,
+    "matched_accuracy": 0.7076923076923077,
+    "matched_macro_f1": 0.687767094017094,
+    "correct_over_all_annotations": 0.575,
+    "withheld_prediction_on_matched": 0,
+    "image_all_annotations_correct": 58,
+    "class_counts": {
+      "R": {
+        "matched": 44,
+        "correct": 24,
+        "annotations": 58
+      },
+      "P": {
+        "matched": 50,
+        "correct": 50,
+        "annotations": 56
+      },
+      "S": {
+        "matched": 36,
+        "correct": 18,
+        "annotations": 46
+      }
+    },
+    "matched_confusion": {
+      "R": {
+        "R": 24,
+        "P": 20,
+        "S": 0,
+        "?": 0
+      },
+      "P": {
+        "R": 0,
+        "P": 50,
+        "S": 0,
+        "?": 0
+      },
+      "S": {
+        "R": 10,
+        "P": 8,
+        "S": 18,
+        "?": 0
+      }
+    }
+  },
+  "pretrained_output_categories": {
+    "default": {
+      "None": 106,
+      "Closed_Fist": 2,
+      "Victory": 5,
+      "Thumb_Up": 5,
+      "Open_Palm": 6,
+      "Thumb_Down": 6
+    },
+    "game_only": {
+      "Open_Palm": 78,
+      "Closed_Fist": 34,
+      "Victory": 18
+    }
+  },
+  "paired": {
+    "trained_only_correct": 112,
+    "pretrained_only_correct": 0,
+    "accuracy_difference_ci95_by_image_bootstrap": [
+      0.7967479674796748,
+      0.9191176470588235
+    ]
+  }
+}
