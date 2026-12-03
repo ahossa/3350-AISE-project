@@ -1,0 +1,7 @@
+classifier,shape,support,precision,recall
+ML,Rock,21,1.0,1.0
+ML,Paper,22,0.9565217391304348,1.0
+ML,Scissors,17,1.0,0.9411764705882353
+rule-based,Rock,21,0.9545454545454546,1.0
+rule-based,Paper,22,1.0,1.0
+rule-based,Scissors,17,1.0,0.9411764705882353

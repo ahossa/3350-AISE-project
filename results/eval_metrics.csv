@@ -1,0 +1,11 @@
+measure,correct / total,rate,95% CI
+Detection precision (hands),60 / 60,1.0,"[0.940, 1.000]"
+Detection recall (hands),60 / 60,1.0,"[0.940, 1.000]"
+Photos with exactly 4 hands detected,15 / 15,1.0,"[0.796, 1.000]"
+Assignment accuracy - orientation rule,60 / 60,1.0,"[0.940, 1.000]"
+Assignment accuracy - position rule,60 / 60,1.0,"[0.940, 1.000]"
+Assignment accuracy - hybrid rule,60 / 60,1.0,"[0.940, 1.000]"
+Shape accuracy - ML,59 / 60,0.9833333333333333,"[0.911, 0.997]"
+Shape accuracy - rule-based,59 / 60,0.9833333333333333,"[0.911, 0.997]"
+All-correct photos (end-to-end),14 / 15,0.9333333333333333,"[0.702, 0.988]"
+Decision-equivalent photos,14 / 15,0.9333333333333333,"[0.702, 0.988]"

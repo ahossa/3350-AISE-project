@@ -1,5 +1,5 @@
 model,cv accuracy (mean),cv accuracy (sd),folds
-k-NN (k=5),1.0,0.0,5
-SVM (RBF),1.0,0.0,5
-Logistic regression,1.0,0.0,5
-Random forest,1.0,0.0,5
+Random forest,0.9939393939393941,0.005532551085910744,5
+k-NN (k=5),0.9939393939393939,0.005532551085910744,5
+Logistic regression,0.98989898989899,0.012371160317086747,5
+SVM (RBF),0.9878581735724593,0.0045060063362187645,5
