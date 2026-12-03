@@ -1,0 +1,17 @@
+detector,image,player_axis,expected_quadrants_after_rotation,observed_quadrants_after_rotation,detected,labelled,quadrants_matched,correct_shapes,correct_owners,correct_physical_sides_self,all_correct,answered,expected_p_left,predicted_p_left,decision_equivalent
+legacy,train_3.png,left_right,RPPS,?PPS,3,4,3,3,3,2,0,0,0.666667,,0
+table,train_3.png,left_right,RPPS,RPPS,4,4,4,4,4,2,1,1,0.666667,0.666667,1
+legacy,train_4.png,top_bottom,RPSP,?PSP,3,4,3,3,3,2,0,0,0.333333,,0
+table,train_4.png,top_bottom,RPSP,?PSP,3,4,3,3,3,2,0,0,0.333333,,0
+legacy,train_5.png,top_bottom,PRSP,P?SP,3,4,3,3,3,2,0,0,0.333333,,0
+table,train_5.png,top_bottom,PRSP,P?SP,3,4,3,3,3,2,0,0,0.333333,,0
+legacy,train_6.png,top_bottom,SPSR,SP?R,3,4,3,3,3,1,0,0,0.666667,,0
+table,train_6.png,top_bottom,SPSR,SPSR,4,4,4,4,4,2,1,1,0.666667,0.666667,1
+legacy,train_9.png,left_right,RRPS,R?PS,3,4,3,3,3,2,0,0,1.0,,0
+table,train_9.png,left_right,RRPS,R?PS,3,4,3,3,3,2,0,0,1.0,,0
+legacy,train_13.png,left_right,RSRS,???S,1,4,1,1,1,1,0,0,1.0,,0
+table,train_13.png,left_right,RSRS,RS?S,3,4,3,3,3,1,0,0,1.0,,0
+legacy,train_17.png,top_bottom,RSSS,RSS?,3,4,3,3,3,1,0,0,0.5,,0
+table,train_17.png,top_bottom,RSSS,RSSS,4,4,4,4,4,2,1,1,0.5,0.5,1
+legacy,train_23.png,top_bottom,SPRS,SP?S,3,4,3,3,3,1,0,0,0.333333,,0
+table,train_23.png,top_bottom,SPRS,SPRS,4,4,4,4,4,2,1,1,0.333333,0.333333,1

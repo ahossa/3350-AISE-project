@@ -1,0 +1,16 @@
+condition,classifier,photos,labelled_hands,detected_hands,matched_hands,correct_shapes,four_matched,answered,decision_equivalent
+Original,ML,15,60,60,60,59,15,15,14
+Original,public RF,15,60,60,60,60,15,15,15
+Original,combined,15,60,60,60,60,15,15,15
+Half brightness,ML,15,60,60,60,60,15,15,15
+Half brightness,public RF,15,60,60,60,60,15,15,15
+Half brightness,combined,15,60,60,60,60,15,15,15
+640 px long edge,ML,15,60,60,60,58,15,15,13
+640 px long edge,public RF,15,60,60,60,60,15,15,15
+640 px long edge,combined,15,60,60,60,60,15,15,15
+Rotate +20°,ML,15,60,58,58,57,13,13,12
+Rotate +20°,public RF,15,60,58,58,58,13,13,13
+Rotate +20°,combined,15,60,58,58,57,13,13,12
+Rotate −20°,ML,15,60,59,59,58,14,14,13
+Rotate −20°,public RF,15,60,59,59,58,14,14,13
+Rotate −20°,combined,15,60,59,59,58,14,14,13

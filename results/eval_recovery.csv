@@ -1,0 +1,11 @@
+condition,recovery,photos,labelled_hands,detected_hands,matched_hands,correct_shapes,four_matched,answered,decision_equivalent
+Original,legacy,15,60,60,60,60,15,15,15
+Original,table,15,60,60,60,60,15,15,15
+Half brightness,legacy,15,60,57,57,57,12,12,12
+Half brightness,table,15,60,60,60,60,15,15,15
+640 px long edge,legacy,15,60,60,60,60,15,15,15
+640 px long edge,table,15,60,60,60,60,15,15,15
+Rotate +20°,legacy,15,60,57,57,56,12,12,11
+Rotate +20°,table,15,60,58,58,57,13,13,12
+Rotate −20°,legacy,15,60,58,58,57,13,13,12
+Rotate −20°,table,15,60,59,59,58,14,14,13

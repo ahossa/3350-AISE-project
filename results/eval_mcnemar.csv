@@ -1,2 +1,7 @@
 A,B,A right & B wrong,A wrong & B right,exact p-value
+combined,public RF,0,0,1.0
+combined,ML,1,0,1.0
+combined,rule-based,1,0,1.0
+public RF,ML,1,0,1.0
+public RF,rule-based,1,0,1.0
 ML,rule-based,0,0,1.0

@@ -1,0 +1,5 @@
+classifier,photos,all four correct,decision equivalent
+combined,15,15,15
+public RF,15,15,15
+ML,15,14,14
+rule-based,15,14,14

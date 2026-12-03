@@ -1,0 +1,226 @@
+condition,classifier,image,photos,labelled_hands,detected_hands,matched_hands,correct_shapes,four_matched,answered,decision_equivalent
+Original,ML,test_1.png,1,4,4,4,4,True,True,True
+Original,ML,test_10.png,1,4,4,4,4,True,True,True
+Original,ML,test_11.png,1,4,4,4,4,True,True,True
+Original,ML,test_12.png,1,4,4,4,4,True,True,True
+Original,ML,test_13.png,1,4,4,4,4,True,True,True
+Original,ML,test_14.png,1,4,4,4,4,True,True,True
+Original,ML,test_15.png,1,4,4,4,4,True,True,True
+Original,ML,test_2.png,1,4,4,4,4,True,True,True
+Original,ML,test_3.png,1,4,4,4,4,True,True,True
+Original,ML,test_4.png,1,4,4,4,4,True,True,True
+Original,ML,test_5.png,1,4,4,4,4,True,True,True
+Original,ML,test_6.png,1,4,4,4,4,True,True,True
+Original,ML,test_7.png,1,4,4,4,4,True,True,True
+Original,ML,test_8.png,1,4,4,4,3,True,True,False
+Original,ML,test_9.png,1,4,4,4,4,True,True,True
+Original,public RF,test_1.png,1,4,4,4,4,True,True,True
+Original,public RF,test_10.png,1,4,4,4,4,True,True,True
+Original,public RF,test_11.png,1,4,4,4,4,True,True,True
+Original,public RF,test_12.png,1,4,4,4,4,True,True,True
+Original,public RF,test_13.png,1,4,4,4,4,True,True,True
+Original,public RF,test_14.png,1,4,4,4,4,True,True,True
+Original,public RF,test_15.png,1,4,4,4,4,True,True,True
+Original,public RF,test_2.png,1,4,4,4,4,True,True,True
+Original,public RF,test_3.png,1,4,4,4,4,True,True,True
+Original,public RF,test_4.png,1,4,4,4,4,True,True,True
+Original,public RF,test_5.png,1,4,4,4,4,True,True,True
+Original,public RF,test_6.png,1,4,4,4,4,True,True,True
+Original,public RF,test_7.png,1,4,4,4,4,True,True,True
+Original,public RF,test_8.png,1,4,4,4,4,True,True,True
+Original,public RF,test_9.png,1,4,4,4,4,True,True,True
+Original,combined,test_1.png,1,4,4,4,4,True,True,True
+Original,combined,test_10.png,1,4,4,4,4,True,True,True
+Original,combined,test_11.png,1,4,4,4,4,True,True,True
+Original,combined,test_12.png,1,4,4,4,4,True,True,True
+Original,combined,test_13.png,1,4,4,4,4,True,True,True
+Original,combined,test_14.png,1,4,4,4,4,True,True,True
+Original,combined,test_15.png,1,4,4,4,4,True,True,True
+Original,combined,test_2.png,1,4,4,4,4,True,True,True
+Original,combined,test_3.png,1,4,4,4,4,True,True,True
+Original,combined,test_4.png,1,4,4,4,4,True,True,True
+Original,combined,test_5.png,1,4,4,4,4,True,True,True
+Original,combined,test_6.png,1,4,4,4,4,True,True,True
+Original,combined,test_7.png,1,4,4,4,4,True,True,True
+Original,combined,test_8.png,1,4,4,4,4,True,True,True
+Original,combined,test_9.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_1.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_10.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_11.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_12.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_13.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_14.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_15.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_2.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_3.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_4.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_5.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_6.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_7.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_8.png,1,4,4,4,4,True,True,True
+Half brightness,ML,test_9.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_1.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_10.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_11.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_12.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_13.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_14.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_15.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_2.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_3.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_4.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_5.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_6.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_7.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_8.png,1,4,4,4,4,True,True,True
+Half brightness,public RF,test_9.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_1.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_10.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_11.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_12.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_13.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_14.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_15.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_2.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_3.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_4.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_5.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_6.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_7.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_8.png,1,4,4,4,4,True,True,True
+Half brightness,combined,test_9.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_1.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_10.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_11.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_12.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_13.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_14.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_15.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_2.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_3.png,1,4,4,4,3,True,True,False
+640 px long edge,ML,test_4.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_5.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_6.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_7.png,1,4,4,4,4,True,True,True
+640 px long edge,ML,test_8.png,1,4,4,4,3,True,True,False
+640 px long edge,ML,test_9.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_1.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_10.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_11.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_12.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_13.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_14.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_15.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_2.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_3.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_4.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_5.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_6.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_7.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_8.png,1,4,4,4,4,True,True,True
+640 px long edge,public RF,test_9.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_1.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_10.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_11.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_12.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_13.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_14.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_15.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_2.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_3.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_4.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_5.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_6.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_7.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_8.png,1,4,4,4,4,True,True,True
+640 px long edge,combined,test_9.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_1.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_10.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_11.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_12.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_13.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_14.png,1,4,3,3,3,False,False,False
+Rotate +20°,ML,test_15.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_2.png,1,4,3,3,3,False,False,False
+Rotate +20°,ML,test_3.png,1,4,4,4,3,True,True,False
+Rotate +20°,ML,test_4.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_5.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_6.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_7.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_8.png,1,4,4,4,4,True,True,True
+Rotate +20°,ML,test_9.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_1.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_10.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_11.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_12.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_13.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_14.png,1,4,3,3,3,False,False,False
+Rotate +20°,public RF,test_15.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_2.png,1,4,3,3,3,False,False,False
+Rotate +20°,public RF,test_3.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_4.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_5.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_6.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_7.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_8.png,1,4,4,4,4,True,True,True
+Rotate +20°,public RF,test_9.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_1.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_10.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_11.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_12.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_13.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_14.png,1,4,3,3,3,False,False,False
+Rotate +20°,combined,test_15.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_2.png,1,4,3,3,3,False,False,False
+Rotate +20°,combined,test_3.png,1,4,4,4,3,True,True,False
+Rotate +20°,combined,test_4.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_5.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_6.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_7.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_8.png,1,4,4,4,4,True,True,True
+Rotate +20°,combined,test_9.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_1.png,1,4,3,3,3,False,False,False
+Rotate −20°,ML,test_10.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_11.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_12.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_13.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_14.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_15.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_2.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_3.png,1,4,4,4,3,True,True,False
+Rotate −20°,ML,test_4.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_5.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_6.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_7.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_8.png,1,4,4,4,4,True,True,True
+Rotate −20°,ML,test_9.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_1.png,1,4,3,3,3,False,False,False
+Rotate −20°,public RF,test_10.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_11.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_12.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_13.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_14.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_15.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_2.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_3.png,1,4,4,4,3,True,True,False
+Rotate −20°,public RF,test_4.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_5.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_6.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_7.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_8.png,1,4,4,4,4,True,True,True
+Rotate −20°,public RF,test_9.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_1.png,1,4,3,3,3,False,False,False
+Rotate −20°,combined,test_10.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_11.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_12.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_13.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_14.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_15.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_2.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_3.png,1,4,4,4,3,True,True,False
+Rotate −20°,combined,test_4.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_5.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_6.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_7.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_8.png,1,4,4,4,4,True,True,True
+Rotate −20°,combined,test_9.png,1,4,4,4,4,True,True,True

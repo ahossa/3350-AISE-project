@@ -1,0 +1,13 @@
+classifier,annotated_class,annotations,matched,correct,correct_over_matched,correct_over_annotations,total_images,total_detections
+Public RF,all,160,136,130,0.9559,0.8125,100,176
+Public RF,R,58,46,45,0.9783,0.7759,100,176
+Public RF,P,56,51,47,0.9216,0.8393,100,176
+Public RF,S,46,39,38,0.9744,0.8261,100,176
+Project RF,all,160,136,134,0.9853,0.8375,100,176
+Project RF,R,58,46,45,0.9783,0.7759,100,176
+Project RF,P,56,51,51,1.0,0.9107,100,176
+Project RF,S,46,39,38,0.9744,0.8261,100,176
+Equal mean,all,160,136,134,0.9853,0.8375,100,176
+Equal mean,R,58,46,45,0.9783,0.7759,100,176
+Equal mean,P,56,51,51,1.0,0.9107,100,176
+Equal mean,S,46,39,38,0.9744,0.8261,100,176

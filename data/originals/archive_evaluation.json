@@ -1,0 +1,70 @@
+{
+  "source": "Team photo handoff, rps photos/labels.csv. The four labels follow top-left, top-right, bottom-left, bottom-right in the archived image before rotation.",
+  "source_csv_sha256": "26a5b780c825ac6a34a53d54c865704648aa2271e63c7cac72acbb21184f8144",
+  "selection": "Include all archived photos absent from train, test and demonstration splits under exact decoded-pixel comparison across quarter-turns. Exclude every documented same-round partner of an active photo and use only the lowest-numbered photo of any remaining burst pair.",
+  "same_round_pairs": [
+    [
+      "train_1.png",
+      "train_2.png"
+    ],
+    [
+      "train_7.png",
+      "train_8.png"
+    ],
+    [
+      "train_10.png",
+      "train_11.png"
+    ],
+    [
+      "train_18.png",
+      "train_19.png"
+    ]
+  ],
+  "frozen_models": {
+    "hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "rps_public_classifier.joblib": "dfbeeaf6b9a19b54f2d26c759f26abb1d8dd2e0562f2adcc33963dddf61e218c",
+    "rps_shape_classifier.joblib": "957446c81034ef1f58269d3413593047034775923e8990a89c5dd9a874597336"
+  },
+  "images": {
+    "train_3.png": {
+      "player_axis": "left_right",
+      "quadrants": "PSRP",
+      "sha256": "ec4d2383f017efa54e2a82d333ccdf3e1f41bbe4c3e5f82a5e670cf6f6c87ed8"
+    },
+    "train_4.png": {
+      "player_axis": "top_bottom",
+      "quadrants": "RPSP",
+      "sha256": "8dc2efdf6b57ef0db0ea6718feb970ea6cf8f604f7898cfdad9bd7829d8da5a0"
+    },
+    "train_5.png": {
+      "player_axis": "top_bottom",
+      "quadrants": "PRSP",
+      "sha256": "a93bfcbc7accf509912d3ae56160cc32847fd1af5e96e8e316aadb5091b2804e"
+    },
+    "train_6.png": {
+      "player_axis": "top_bottom",
+      "quadrants": "SPSR",
+      "sha256": "53435cc8a85b0a8c02d43412895030df31efadfef609a2102a58c9869ab65d53"
+    },
+    "train_9.png": {
+      "player_axis": "left_right",
+      "quadrants": "RSRP",
+      "sha256": "0f3f6625ef931ce02092d87c12bcc69dacb5ba30e34139b35706194317ae027b"
+    },
+    "train_13.png": {
+      "player_axis": "left_right",
+      "quadrants": "SSRR",
+      "sha256": "80181f511a2bc9bb4c050a0aa8088eec195d147ae954093ebc9e306eef92607b"
+    },
+    "train_17.png": {
+      "player_axis": "top_bottom",
+      "quadrants": "RSSS",
+      "sha256": "aacffae6174628e6b06d4b870237c2144b65748ddcf1c3d34e6bd2fd899901ad"
+    },
+    "train_23.png": {
+      "player_axis": "top_bottom",
+      "quadrants": "SPRS",
+      "sha256": "c7eedb09c84c60111666f622c5fb73124806d884230f6a0571ef455cad39f814"
+    }
+  }
+}

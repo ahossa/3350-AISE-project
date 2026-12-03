@@ -1,13 +1,17 @@
 {
-  "timestamp": "2026-12-03T18:17:34",
-  "python": "3.14.7",
-  "platform": "Windows-11-10.0.26200-SP0",
+  "timestamp": "2026-12-03T18:52:37",
+  "python": "3.12.10",
+  "platform": "macOS-27.2-arm64-arm-64bit",
   "numpy": "2.5.5",
-  "pandas": "3.1.1",
+  "pandas": "3.1.2",
   "matplotlib": "3.11.2",
   "opencv": "5.1.0",
   "scipy": "1.18.1",
-  "mediapipe": "1.2.3",
+  "mediapipe": "1.3.0",
   "scikit-learn": "1.9.1",
-  "seed": 3350
+  "seed": 3350,
+  "hand model present": true,
+  "hand detector in use": "MediaPipe HandLandmarker (num_hands=4, tta=auto, crop_frac=0.55, recovery=table)",
+  "shape classifier in use": "Combined (50% public, 50% project)",
+  "capture config": "{\"self_side\": \"bottom\", \"mirrored\": false, \"assignment_method\": \"orientation\", \"hands_per_player\": 2}"
 }

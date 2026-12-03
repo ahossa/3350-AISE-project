@@ -1,0 +1,63 @@
+{
+  "seed": 3350,
+  "sha256": {
+    "drg": "3ba1e5daf5beba5358afe6f9c2e43ff9040789603e0405a81a50353a3ae2d508",
+    "hagrid": "575efb79315ee0de1415bbbacb0ded975ad156cb7c43b1538f27a91c29134861",
+    "gesture_recognizer": "97952348cf6a6a4915c2ea1496b4b37ebabc50cbbf80571435643c455f2b0482"
+  },
+  "selected_model": "Random forest",
+  "model_sha256": "dfbeeaf6b9a19b54f2d26c759f26abb1d8dd2e0562f2adcc33963dddf61e218c",
+  "versions": {
+    "mediapipe": "0.10.31",
+    "opencv": "4.12.0",
+    "scikit-learn": "1.9.1"
+  },
+  "hagrid_requested_cap_per_class": 1000,
+  "training_hands": 4977,
+  "class_counts": {
+    "P": 1693,
+    "R": 1623,
+    "S": 1661
+  },
+  "source_counts": {
+    "drg": {
+      "P:considered": 712,
+      "P:used": 706,
+      "P:no_landmarks": 6,
+      "P:recovered": 1,
+      "R:considered": 726,
+      "R:used": 691,
+      "R:recovered": 6,
+      "R:no_landmarks": 35,
+      "S:considered": 750,
+      "S:used": 700,
+      "S:recovered": 19,
+      "S:no_landmarks": 50
+    },
+    "hagrid": {
+      "R:considered": 1000,
+      "R:used": 932,
+      "R:recovered": 288,
+      "R:no_landmarks": 68,
+      "P:considered": 1000,
+      "P:used": 987,
+      "P:no_landmarks": 13,
+      "P:recovered": 27,
+      "S:considered": 1000,
+      "S:recovered": 38,
+      "S:used": 961,
+      "S:no_landmarks": 39
+    }
+  },
+  "selection_validation_hands": 574,
+  "selection_validation_subjects": 369,
+  "selection_validation_classes": {
+    "R": 193,
+    "P": 187,
+    "S": 194
+  },
+  "balanced_accuracy": {
+    "SVM (RBF)": 0.9964992557472848,
+    "Random forest": 0.9982817869415808
+  }
+}
