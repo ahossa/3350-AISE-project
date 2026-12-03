@@ -1,0 +1,172 @@
+{
+  "sample_1.png": {
+    "hands": [
+      {
+        "player": "opponent",
+        "shape": "R",
+        "x": 0.1099,
+        "y": 0.2537
+      },
+      {
+        "player": "opponent",
+        "shape": "P",
+        "x": 0.5815,
+        "y": 0.3122
+      },
+      {
+        "player": "self",
+        "shape": "P",
+        "x": 0.2803,
+        "y": 0.7144
+      },
+      {
+        "player": "self",
+        "shape": "S",
+        "x": 0.6814,
+        "y": 0.6995
+      }
+    ],
+    "conditions": {
+      "lighting": "unspecified",
+      "background": "unspecified",
+      "orientation": "unspecified"
+    },
+    "labelled": "2026-12-02T20:58:58"
+  },
+  "sample_2.png": {
+    "hands": [
+      {
+        "player": "opponent",
+        "shape": "R",
+        "x": 0.1823,
+        "y": 0.2745
+      },
+      {
+        "player": "opponent",
+        "shape": "P",
+        "x": 0.5268,
+        "y": 0.3112
+      },
+      {
+        "player": "self",
+        "shape": "R",
+        "x": 0.1976,
+        "y": 0.6719
+      },
+      {
+        "player": "self",
+        "shape": "R",
+        "x": 0.5121,
+        "y": 0.6609
+      }
+    ],
+    "conditions": {
+      "lighting": "unspecified",
+      "background": "unspecified",
+      "orientation": "unspecified"
+    },
+    "labelled": "2026-12-02T20:59:06"
+  },
+  "sample_3.png": {
+    "hands": [
+      {
+        "player": "opponent",
+        "shape": "R",
+        "x": 0.3396,
+        "y": 0.3734
+      },
+      {
+        "player": "opponent",
+        "shape": "P",
+        "x": 0.6762,
+        "y": 0.3872
+      },
+      {
+        "player": "self",
+        "shape": "R",
+        "x": 0.3837,
+        "y": 0.6608
+      },
+      {
+        "player": "self",
+        "shape": "S",
+        "x": 0.729,
+        "y": 0.7366
+      }
+    ],
+    "conditions": {
+      "lighting": "unspecified",
+      "background": "unspecified",
+      "orientation": "unspecified"
+    },
+    "labelled": "2026-12-02T20:59:15"
+  },
+  "sample_4.png": {
+    "hands": [
+      {
+        "player": "opponent",
+        "shape": "S",
+        "x": 0.3267,
+        "y": 0.3092
+      },
+      {
+        "player": "opponent",
+        "shape": "P",
+        "x": 0.6776,
+        "y": 0.3652
+      },
+      {
+        "player": "self",
+        "shape": "R",
+        "x": 0.3879,
+        "y": 0.6915
+      },
+      {
+        "player": "self",
+        "shape": "S",
+        "x": 0.7318,
+        "y": 0.7527
+      }
+    ],
+    "conditions": {
+      "lighting": "unspecified",
+      "background": "unspecified",
+      "orientation": "unspecified"
+    },
+    "labelled": "2026-12-02T20:59:30"
+  },
+  "sample_5.png": {
+    "hands": [
+      {
+        "player": "opponent",
+        "shape": "S",
+        "x": 0.384,
+        "y": 0.2746
+      },
+      {
+        "player": "opponent",
+        "shape": "S",
+        "x": 0.7271,
+        "y": 0.2913
+      },
+      {
+        "player": "self",
+        "shape": "P",
+        "x": 0.4494,
+        "y": 0.6957
+      },
+      {
+        "player": "self",
+        "shape": "R",
+        "x": 0.7649,
+        "y": 0.6963
+      }
+    ],
+    "conditions": {
+      "lighting": "unspecified",
+      "background": "unspecified",
+      "orientation": "unspecified"
+    },
+    "labelled": "2026-12-02T20:59:40"
+  }
+}

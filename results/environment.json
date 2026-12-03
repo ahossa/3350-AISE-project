@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T20:13:47",
+  "timestamp": "2026-12-02T20:34:51",
   "python": "3.14.7",
   "platform": "Windows-11-10.0.26200-SP0",
   "numpy": "2.5.5",
@@ -9,8 +9,5 @@
   "scipy": "1.18.1",
   "mediapipe": "1.2.3",
   "scikit-learn": "1.9.1",
-  "seed": 3350,
-  "hand model present": true,
-  "shape classifier in use": "ML: k-NN (k=5)",
-  "capture config": "{\"self_side\": \"bottom\", \"mirrored\": false, \"assignment_method\": \"orientation\", \"hands_per_player\": 2}"
+  "seed": 3350
 }
