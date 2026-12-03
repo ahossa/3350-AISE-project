@@ -1,0 +1,4 @@
+data/external/*
+!data/external/README.md
+.DS_Store
+.ipynb_checkpoints/
