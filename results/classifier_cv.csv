@@ -1,0 +1,5 @@
+model,cv accuracy (mean),cv accuracy (sd),folds
+k-NN (k=5),1.0,0.0,5
+SVM (RBF),1.0,0.0,5
+Logistic regression,1.0,0.0,5
+Random forest,1.0,0.0,5

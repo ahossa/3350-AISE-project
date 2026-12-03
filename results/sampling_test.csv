@@ -1,0 +1,5 @@
+"ours (L,R)",theirs,P(keep LEFT) computed,empirical,95% CI low,95% CI high,computed inside CI,chi2 p-value
+PS,PR,0.6667,0.6573,0.6479,0.6665,False,0.047
+RP,PS,0.3333,0.3443,0.335,0.3537,False,0.02
+RS,PS,0.3333,0.3285,0.3194,0.3378,True,0.305
+PP,RS,0.5,0.504,0.4942,0.5138,True,0.424

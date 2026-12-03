@@ -1,6 +1,6 @@
 image,hands detected,"expected you (L,R)","predicted you (L,R)",expected opp,predicted opp,perception correct,P(keep LEFT),P(keep RIGHT),game value,total ms
-sample_1.png,3,n/a,PP,n/a,P,,,,,395.8
-sample_2.png,4,n/a,RR,n/a,RP,,0.5,0.5,-1,484.8
-sample_3.png,4,n/a,RS,n/a,RP,,0.667,0.333,-1/3,730.6
-sample_4.png,4,n/a,RS,n/a,SP,,0.333,0.667,1/3,900.8
-sample_5.png,4,n/a,PR,n/a,SS,,0.0,1.0,1,1141.5
+sample_1.png,4,n/a,PR,n/a,RP,,1.0,0.0,0,861.9
+sample_2.png,4,n/a,RR,n/a,RP,,0.5,0.5,-1,713.5
+sample_3.png,4,n/a,RS,n/a,RP,,0.667,0.333,-1/3,499.9
+sample_4.png,4,n/a,RS,n/a,SP,,0.333,0.667,1/3,849.6
+sample_5.png,4,n/a,PR,n/a,SS,,0.0,1.0,1,960.7
