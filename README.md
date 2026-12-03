@@ -17,7 +17,7 @@ results/         every table (CSV) and figure (PNG) the notebook produces
 ```
 
 ## Setup
-1. `pip install -r requirements.txt` (Python 3.10–3.12; if `pip install mediapipe` fails, use Python 3.11 or 3.12).
+1. Tested on Python 3.14.7
 2. Open the notebook **from this folder** and choose *Run All*. The first run downloads MediaPipe's hand model (~7.5 MB) into `models/`. If the download fails (offline, or a certificate error), download `hand_landmarker.task` from the URL printed in §2.0 and put it in `models/`.
 
 ## What runs right now, without any photos
@@ -27,15 +27,6 @@ results/         every table (CSV) and figure (PNG) the notebook produces
 * Synthetic geometry tests: feature invariance, player-assignment rules vs. hand rotation, classifier vs. landmark noise.
 * Manual play (`play_manual`) and the full display, including private mode and `reveal`.
 
-## What the team still needs to do
-1. **Take photos** following the protocol in §2.5: the camera looks down, your hands enter from the **bottom** of the frame, the four hands are separated, and conditions vary. Put photos in `data/train/` and `data/test/` (from *different* sessions), and 5 demo photos in `sample_images/`. Use JPG/PNG, not HEIC.
-2. **Check the detector first** on 2–3 photos (§3.3 with `PLAY_SOURCE = 'file'`). The MediaPipe wrapper was tested with mocked output, but not yet on your real photos. If upside-down hands or fists are missed, change `tta='auto'` to `tta='always'` in the first cell of §2.5, or lower `min_detection_confidence`.
-3. **Label** the photos: set `RUN_LABELING_TRAIN / _TEST / _SAMPLES = True` in §2.5 and run that cell. For each numbered detection, type a token such as `sP oR sS oP` (s = self, o = opponent; x = not a hand).
-4. *(Optional)* Download the Kaggle RPS dataset into `data/external/` and set `USE_EXTERNAL_DATASET = True` (§2.6).
-5. **Train**: §2.6 trains automatically when no saved model exists (set `RETRAIN = True` to retrain after adding photos).
-6. **Evaluate**: §3.6 runs automatically once `data/test/labels.json` exists (tables, confusion matrices, CIs, error gallery, latency).
-7. **Write the report**: search the notebook for `TODO (report)`. The title cell needs names and student numbers.
-8. **Before submitting**: *Restart Kernel & Run All*, keep the outputs, and upload the notebook, `requirements.txt`, `models/` (all three files), and `sample_images/` (5 photos + `expected_labels.json`). Including `data/test/` lets the instructor re-run the evaluation.
 
 ## Main settings
 | Setting | Where | Meaning |
